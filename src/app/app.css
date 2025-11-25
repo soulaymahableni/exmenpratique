@@ -1,0 +1,12 @@
+nav {
+  background: linear-gradient(to right, #dc2626, #b91c1c); /* dégradé rouge foncé */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+nav a {
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: #facc15; /* jaune au survol */
+}
