@@ -1,9 +1,11 @@
 import { Component, OnInit } from '@angular/core';
 import { PostService } from '../services/post';
 import { Post } from '../models/post';
+import { PostItem } from '../post-item/post-item';
+import { CommonModule } from '@angular/common';
 @Component({
   selector: 'app-post-list',
-  imports: [],
+  imports: [CommonModule, PostItem],
   templateUrl: './post-list.html',
   styleUrl: './post-list.css',
 })
